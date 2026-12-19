@@ -11,8 +11,4 @@
     <PackageReference Include="ClosedXML" Version="0.105.1" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="ExcelSheets\" />
-  </ItemGroup>
-
 </Project>
